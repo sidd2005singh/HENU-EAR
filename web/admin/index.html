@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>Henu Admin</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+
+<body>
+    <div id="login" class="container">
+        <h1>Henu Admin</h1>
+        <input type="text" id="username" placeholder="Username" value="henuear">
+        <input type="password" id="password" placeholder="Password" value="123abc">
+        <button onclick="login()">Login</button>
+    </div>
+
+    <div id="dashboard" class="container" style="display:none;">
+        <h1>Admin Dashboard</h1>
+        <div class="stats">
+            <div class="stat-box">
+                <h3>Total Users</h3>
+                <p id="totalUsers">0</p>
+            </div>
+            <div class="stat-box">
+                <h3>Premium Users</h3>
+                <p id="premiumUsers">0</p>
+            </div>
+            <div class="stat-box">
+                <h3>Conversations</h3>
+                <p id="totalConversations">0</p>
+            </div>
+        </div>
+        <div id="usersList"></div>
+    </div>
+
+    <script src="admin.js"></script>
+</body>
+
+</html>
